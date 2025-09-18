@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Okdcommerce</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f4f4f4;
+      color: #333;
+    }
+    header {
+      background-color: #0078D7;
+      color: white;
+      padding: 30px 20px;
+      text-align: center;
+    }
+    .container {
+      max-width: 1000px;
+      margin: auto;
+      padding: 20px;
+      background-color: white;
+    }
+    h2 {
+      color: #0078D7;
+      margin-top: 40px;
+    }
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+    ul li::before {
+      content: "✔️ ";
+    }
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 15px;
+      margin-top: 20px;
+    }
+    .gallery img {
+      width: 100%;
+      border-radius: 8px;
+      box-shadow: 0 0 5px rgba(0,0,0,0.1);
+    }
+    form {
+      margin-top: 20px;
+      display: grid;
+      gap: 10px;
+    }
+    input, textarea {
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      font-size: 1em;
+    }
+    button {
+      background-color: #0078D7;
+      color: white;
+      border: none;
+      padding: 10px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #005fa3;
+    }
+    iframe {
+      margin-top: 20px;
+      border-radius: 8px;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      font-size: 0.9em;
+      color: #666;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Bienvenue chez Okdcommerce</h1>
+  <p>Vos idées, notre expertise</p>
+</header>
+
+<div class="container">
+  <h2>Nos services</h2>
+  <ul>
+    <h2>Nous trouver</h2>
+<iframe
+  src="https://www.google.com/maps?q=Keur+Massar,+Dakar,+Sénégal&output=embed"
+  width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy">
+</iframe>
+<a href="https://wa.me/221783257522" target="_blank">
+  <button style="background-color:#25D366; color:white; padding:10px 20px; border:none; border-radius:5px;">
+    📲 Discuter sur WhatsApp
+  </button>
+</a>
+<form action="https://formspree.io/f/yourFormID" method="POST">
+  <input type="text" name="name" placeholder="Votre nom" required>
+  <input type="email" name="email" placeholder="Votre email" required>
+  <textarea name="message" rows="5" placeholder="Votre message" required></textarea>
+  <button type="submit">Envoyer</button>
+</form>
+    <li>Création de sites web professionnels</li>
+    <li>Design de logos et affiches (mariage, fiançailles...)</li>
+    <li>Rédaction de CV professionnels</li>
+    <li>Préinscription pour demande de visa</li>
+    <li>Inscription aux concours</li>
+  </ul>
+  <h2>Galerie</h2>
+  <div class="gallery">
+    <img src="logo1.jpg" alt="Exemple de logo">
+    <img src="affiche_mariage.jpg" alt="Affiche de mariage">
+    <img src="cv_pro.jpg" alt="CV professionnel">
